@@ -50,5 +50,5 @@ When running the application, the following text files are created automatically
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/MahamNaveed/Mood-Tracke.git](https://github.com/MahamNaveed/Mood-Tracke.git)
-   cd Mood-Tracke
+   git clone [https://github.com/MahamNaveed/Mood-Tracke.git](https://github.com/MahamNaveed/Mood-Tracker.git)
+   cd Mood-Tracker
