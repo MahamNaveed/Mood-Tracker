@@ -48,7 +48,7 @@ When running the application, the following text files are created automatically
 
 ### Compilation & Execution
 
-1. **Clone the repository** (or save the source code as `main.cpp`):
+1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/MindWell.git
-   cd MindWell
+   git clone [https://github.com/MahamNaveed/Mood-Tracke.git](https://github.com/MahamNaveed/Mood-Tracke.git)
+   cd Mood-Tracke
